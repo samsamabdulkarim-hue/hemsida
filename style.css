@@ -1,0 +1,101 @@
+/* Grundinställningar för sidan. Vanlig text ska använda Candara,
+   Verdana eller sans-serif enligt uppgiften. */
+body {
+    font-family: Candara, Verdana, sans-serif;
+    margin: 30px 60px;
+    line-height: 1.4;
+    color: #111;
+}
+
+/* Alla rubriknivåer h1-h6 ska använda Arial, Helvetica eller sans-serif. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Huvudrubriken görs stor för att likna exempelsidan. */
+h1 {
+    font-size: 42px;
+    margin-bottom: 28px;
+}
+
+/* Ger lite extra mellanrum före större avsnitt. */
+h2 {
+    margin-top: 34px;
+}
+
+/* Klassen används för forskningsinformationen för att ge den
+   ett litet indrag liknande exempelsidan. */
+.forskningsinfo {
+    margin-left: 70px;
+    margin-top: 28px;
+    margin-bottom: 28px;
+}
+
+/* Tabell 1 har ett unikt id och får den rosa bakgrundsfärgen #ffcccc. */
+#tabell1 {
+    background-color: #ffcccc;
+    border: 1px solid #333;
+    border-collapse: separate;
+    border-spacing: 0;
+    padding: 12px 18px;
+    margin-bottom: 40px;
+}
+
+/* Ger tabell 1 luft mellan kolumner och rader. */
+#tabell1 td {
+    padding: 4px 18px 4px 0;
+}
+
+/* Tabell 2 använder en class och får den orange bakgrundsfärgen #ffcc99. */
+.tabell2 {
+    background-color: #ffcc99;
+    border: 1px solid #333;
+    border-collapse: separate;
+    border-spacing: 0;
+    padding: 12px 18px;
+    min-width: 560px;
+}
+
+/* Ger tabell 2 bättre läsbarhet och placerar siffrorna i höger kolumn. */
+.tabell2 th,
+.tabell2 td {
+    padding: 4px 12px 4px 0;
+    text-align: left;
+}
+
+/* Rubrikraden markeras med en linje under texten liknande exempelsidan. */
+.tabell2 thead th {
+    border-bottom: 1px solid #333;
+}
+
+/* Fotnoten i tabell 2 får mörk bakgrund så att den liknar exempelbilden. */
+.tabell2 tfoot td {
+    background-color: #333;
+    color: white;
+    font-style: italic;
+    padding: 3px 6px;
+}
+
+/* Källtexten längst ner ska vara grön enligt färgkoden i uppgiften. */
+.kalla {
+    color: #009900;
+    text-align: right;
+    margin-top: 26px;
+}
+
+/* Länken i källtexten görs grön så att den följer samma färgsättning. */
+.kalla a {
+    color: #009900;
+}
+
+/* :hover ändrar både text- och bakgrundsfärg när muspekaren ligger över länken.
+   Detta visar att sidan reagerar på användarens muspekare enligt uppgiften. */
+.kalla a:hover {
+    color: white;
+    background-color: #009900;
+}
